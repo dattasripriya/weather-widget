@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast Widget</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-cloud-sun"></i>Weather Forecast Widget</h1>
+           <p class="subtitle">Real-Time weather data for your location</p>
+        </header>
+        <main>
+            <div class="widget-container">
+                <div class="search-search">
+                    <div class="search-box">
+                        <input type="text" id="city-input" placeholder="Enter city name:">
+                        <button id="search-btn"><i class="fas fa-search"></i>search</button>
+                        <button id="location-btn"><i class="fas fa-location-arrow"></i>use my location</button>
+                    </div><br>
+                    <div class="unit-toggle">
+                        <span class="unit-label">Units:</span>
+                        <button class="unit-btn active" data-unit="metric">°C/m/s</button>
+                        <button class="unit-btn" data-unit="imperial">°F/mph</button>                     
+                    </div><br>
+                </div>
+                <div class="weather-widget">
+                    <div class="current-weather">
+                        <div class="location-info">
+                            <h2 id="city-name">Loading....</h2>
+                            <p id="current-date">-</p>
+                            <p id="weather-description">-</p>
+                        </div>
+                       <div class="temperature-display">
+                        <div class="temp-main">
+                            <span id="current-temp">--</span>
+                            <span id="temp-unit">°C</span>
+                        </div>
+                        <div class="temp-feels-like">feels-like: <span id="feels-like">--</span><span id="feels-unit">°C</span></div>
+                       </div>
+                    </div>
+               <div>
+                <div class="weather-details"> <div class="weather-icon" id="weather-icon"> <i class="fas fa-sun"></i></div>
+            <div class="weather-stats"> <div class="stat"><i class="fas fa-wind"></i></div><span class="stat-label">Wind</span><span class="stat-value" id="wind-speed">--</span>
+        <span class="stat-unit" id="wind-unit">m/s</span></div></div>
+        <div class="stat"><i class="fas fa-tint"></i></div>
+       <span class="stat-label">Humidity</span><span class="stat-value" id="humidity">--</span><span class="stat-unit">%</span>
+    </div> </div>
+    <div class="stat"><i class="fas fa-tachometer-alt"></i> <div><span class="stat-label">pressure</span><span class="stat-value" id="pressure">--</span><span class="stat-unit">hPa</span> 
+    </div>
+</div>
+      <div class="stat"><i class="fas fa-eye"></i><div><span class="stat-level">visibility</span><span class="stat-value" id="visibility">--</span class="stat-unit">km</span>
+    </div>
+</div>
+</div>
+</div>
+</div><div class="forecast-section">
+    <h3><i class="fas fa-calender-alt"></i>5-Day Forecast</h3></div><br>
+    <div class="forecast-container" id="forecast-container">
+        <div class="forecast-loading">loading forecast data...</div>
+    </div>
+</div>
+<div class="widget-footer">
+    <div class="api-status">
+        <span id="status-indicator" id="api-status"></span>
+        <span id="api-message">Using OpenWeatherMap API</span>
+    </div>
+    <div class="last-updated">Last updated: <span id="last-updated">--</span></div>
+</div></div>
+<div class="instruction"><h1><i class="fas fa-info-circle"></i>How to use</h1>
+<ul>
+    <li>Enter a city name and click <strong>search</strong></li>
+    <li>click <strong>Use my location</strong>for automatic detection</li>
+    <li>Toggle between <strong>°C/m/s</strong>and <strong>°F/mph</strong>units</li>
+    <li>Data updates automatically every 10 minutes</li>
+</ul>
+</div></div>
+</main>
+<footer>
+    <p>Weather Forecast Widget &copy; 2023 | Powered by OpenWeatherMap API</p>
+    <p class="credit">Icons by font Awesome</p>
+</footer>
+    </div>
+    <script src="script.js"></script>
+    
+</body>
+</html>
